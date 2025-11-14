@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Khayck Fronza
 
-<img align='center' src="https://https://github.com/khayck/khayck/blob/main/octocat-1763125543581.png" width="215">
+<img align='center' src="https://github.com/khayck/khayck/blob/main/octocat-1763125543581.png" width="215">
 
 ## 🚀 Sobre mim
 - 🎓 Estudante de Desenvolvimento de Sistemas  
