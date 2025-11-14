@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá, eu sou Khayck Fronza
 
-<!--
-**khayck/khayck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas  
+- 💻 Experiência em projetos acadêmicos e pessoais com Javascript, Python e SQL  
+- 🌱 Atualmente aprendendo sobre desenvolvimento web com Node.js  
+- 🎯 Objetivo: atuar como desenvolvedor júnior em empresas de tecnologia  
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- Linguagens:Python, JavaScript  
+- Banco de Dados: MySQL  
+- Ferramentas: Git, VS Code, google colab  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos em destaque
+- [Sistema de Biblioteca](link) – CRUD completo em Java com MySQL  
+- [Aplicativo de Tarefas](link) – Frontend em React integrado a API REST  
+
+## 📫 Contato
+- Email: khayck.fronza@escola.pr.gov.br   
+- [GitHub](github.com/khayck)  
+
+---
+✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
